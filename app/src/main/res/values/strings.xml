@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">SongBinder</string>
+    <string name="brand_tagline">Pro Digital Gig Bag</string>
+    <string name="nav_songs">Songs</string>
+    <string name="nav_setlists">Setlists</string>
+    <string name="search_library_hint">Search library...</string>
+    <string name="empty_library_title">Your library is empty</string>
+    <string name="empty_library_subtitle">Start by adding a new song.</string>
+    <string name="create_first_song">Create your first song</string>
+    <string name="empty_setlists_title">No setlists created yet</string>
+    <string name="empty_setlists_subtitle">Ready your show flow.</string>
+    <string name="create_blank_setlist">Create blank setlist</string>
+    <string name="settings_title">Settings</string>
+    <string name="signin_headline">Keep your songs organized and ready on any stage.</string>
+    <string name="signin_body">Build setlists, edit lyrics, and run performance mode from one clean library. Sign in to sync with Supabase, or keep working locally on this device.</string>
+    <string name="signin_offline_note">Your songs and setlists stay stored on this device unless you choose to sign in.</string>
+</resources>
